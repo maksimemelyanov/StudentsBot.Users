@@ -1,0 +1,12 @@
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.External/bin/Debug/net9.0/StudentsBot.Users.External.deps.json
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.External/bin/Debug/net9.0/StudentsBot.Users.External.dll
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.External/bin/Debug/net9.0/StudentsBot.Users.External.pdb
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.External/obj/Debug/net9.0/StudentsBot.Users.External.csproj.AssemblyReference.cache
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.External/obj/Debug/net9.0/StudentsBot.Users.External.GeneratedMSBuildEditorConfig.editorconfig
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.External/obj/Debug/net9.0/StudentsBot.Users.External.AssemblyInfoInputs.cache
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.External/obj/Debug/net9.0/StudentsBot.Users.External.AssemblyInfo.cs
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.External/obj/Debug/net9.0/StudentsBot.Users.External.csproj.CoreCompileInputs.cache
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.External/obj/Debug/net9.0/StudentsBot.Users.External.dll
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.External/obj/Debug/net9.0/refint/StudentsBot.Users.External.dll
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.External/obj/Debug/net9.0/StudentsBot.Users.External.pdb
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.External/obj/Debug/net9.0/ref/StudentsBot.Users.External.dll

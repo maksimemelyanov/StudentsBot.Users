@@ -1,0 +1,3 @@
+obj/Debug/net9.0/Students/protos/Students.cs \
+obj/Debug/net9.0/Students/protos/StudentsGrpc.cs: Students/protos/common.proto\
+ Students/protos/students.proto

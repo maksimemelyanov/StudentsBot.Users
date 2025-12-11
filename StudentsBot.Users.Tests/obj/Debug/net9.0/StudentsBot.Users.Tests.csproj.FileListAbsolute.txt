@@ -1,0 +1,11 @@
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.Tests/bin/Debug/net9.0/StudentsBot.Users.Tests.deps.json
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.Tests/bin/Debug/net9.0/StudentsBot.Users.Tests.dll
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.Tests/bin/Debug/net9.0/StudentsBot.Users.Tests.pdb
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.Tests/obj/Debug/net9.0/StudentsBot.Users.Tests.GeneratedMSBuildEditorConfig.editorconfig
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.Tests/obj/Debug/net9.0/StudentsBot.Users.Tests.AssemblyInfoInputs.cache
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.Tests/obj/Debug/net9.0/StudentsBot.Users.Tests.AssemblyInfo.cs
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.Tests/obj/Debug/net9.0/StudentsBot.Users.Tests.csproj.CoreCompileInputs.cache
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.Tests/obj/Debug/net9.0/StudentsBot.Users.Tests.dll
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.Tests/obj/Debug/net9.0/refint/StudentsBot.Users.Tests.dll
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.Tests/obj/Debug/net9.0/StudentsBot.Users.Tests.pdb
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.Tests/obj/Debug/net9.0/ref/StudentsBot.Users.Tests.dll

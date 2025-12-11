@@ -1,0 +1,60 @@
+syntax = "proto3";
+option csharp_namespace = "Students.UsersGrpc";
+
+import "google/protobuf/wrappers.proto";
+
+service Users {
+  rpc GetUserById (GetUserByIdRequest) returns (GetUserByIdResponse);
+  rpc GetUsers (GetUsersRequest) returns (GetUsersResponse);
+  rpc CreateUser (CreateUserRequest) returns (CreateUserResponse);
+  rpc UpdateUser (UpdateUserRequest) returns (UpdateUserResponse);
+  rpc DeleteUser (DeleteUserRequest) returns (DeleteUserResponse);
+}
+
+message GetUserByIdRequest {
+  int32 id = 1;
+}
+
+message GetUserByIdResponse {
+  User value = 1;
+}
+
+message GetUsersRequest {
+}
+
+message GetUsersResponse {
+  repeated User Value = 1;
+}
+
+message CreateUserRequest {
+  google.protobuf.StringValue username = 1;
+  int64 telegram_id = 2;
+  int32 student_id = 3;
+}
+
+message CreateUserResponse{
+  int32 id = 1;
+}
+
+message UpdateUserRequest {
+  int32 id = 1;
+  google.protobuf.StringValue username = 2;
+  int64 telegram_id = 3;
+}
+
+message UpdateUserResponse{
+}
+
+message DeleteUserRequest {
+  int32 id = 1;
+}
+
+message DeleteUserResponse{
+}
+
+message User {
+  int32 id = 1;
+  google.protobuf.StringValue username = 2;
+  int64 telegram_id = 3;
+  int32 student_id = 4;
+}

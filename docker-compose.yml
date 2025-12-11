@@ -1,0 +1,16 @@
+﻿services:
+  studentsbot.users:
+    image: studentsbot.users
+    build:
+      context: .
+      dockerfile: StudentsBot.Users/Dockerfile
+    container_name: studentsbot.users
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
+    networks:
+      - app-network
+
+networks:
+  app-network:
+    driver: bridge

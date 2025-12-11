@@ -1,0 +1,17 @@
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.Infrastructure/bin/Debug/net9.0/StudentsBot.Users.Infrastructure.deps.json
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.Infrastructure/bin/Debug/net9.0/StudentsBot.Users.Infrastructure.runtimeconfig.json
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.Infrastructure/bin/Debug/net9.0/StudentsBot.Users.Infrastructure.dll
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.Infrastructure/bin/Debug/net9.0/StudentsBot.Users.Infrastructure.pdb
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.Infrastructure/bin/Debug/net9.0/StudentsBot.Users.Domain.dll
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.Infrastructure/bin/Debug/net9.0/StudentsBot.Users.Domain.pdb
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.Infrastructure/obj/Debug/net9.0/StudentsBot.Users.Infrastructure.csproj.AssemblyReference.cache
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.Infrastructure/obj/Debug/net9.0/StudentsBot.Users.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.Infrastructure/obj/Debug/net9.0/StudentsBot.Users.Infrastructure.AssemblyInfoInputs.cache
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.Infrastructure/obj/Debug/net9.0/StudentsBot.Users.Infrastructure.AssemblyInfo.cs
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.Infrastructure/obj/Debug/net9.0/StudentsBot.Users.Infrastructure.csproj.CoreCompileInputs.cache
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.Infrastructure/obj/Debug/net9.0/Students.3DC0D400.Up2Date
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.Infrastructure/obj/Debug/net9.0/StudentsBot.Users.Infrastructure.dll
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.Infrastructure/obj/Debug/net9.0/refint/StudentsBot.Users.Infrastructure.dll
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.Infrastructure/obj/Debug/net9.0/StudentsBot.Users.Infrastructure.pdb
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.Infrastructure/obj/Debug/net9.0/StudentsBot.Users.Infrastructure.genruntimeconfig.cache
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.Infrastructure/obj/Debug/net9.0/ref/StudentsBot.Users.Infrastructure.dll

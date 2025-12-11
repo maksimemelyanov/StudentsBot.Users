@@ -1,0 +1,6 @@
+@StudentsBot.Users_HostAddress = http://localhost:5222
+
+GET {{StudentsBot.Users_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

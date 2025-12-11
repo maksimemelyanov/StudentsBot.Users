@@ -1,0 +1,58 @@
+syntax = "proto3";
+option csharp_namespace = "Students.StudentsGrpc";
+
+import "Students/protos/common.proto";
+
+service StudentsGrpService {
+  rpc GetStudentById (GetStudentByIdRequest) returns (GetStudentByIdResponse);
+  rpc GetStudents (GetStudentsRequest) returns (GetStudentsResponse);
+  rpc CreateStudent (CreateStudentRequest) returns (CreateStudentResponse);
+  rpc UpdateStudent (UpdateStudentRequest) returns (UpdateStudentResponse);
+  rpc DeleteStudent (DeleteStudentRequest) returns (DeleteStudentResponse);
+}
+
+message GetStudentByIdRequest {
+  int32 id = 1;
+}
+
+message GetStudentByIdResponse {
+  Student value = 1;
+}
+
+message GetStudentsRequest {
+}
+
+message GetStudentsResponse {
+  repeated Student Value = 1;
+}
+
+message CreateStudentRequest {
+  string name = 1;
+  int32 group_id = 2;
+}
+
+message CreateStudentResponse{
+  int32 id = 1;
+}
+
+message UpdateStudentRequest {
+  int32 id = 1;
+  string name = 2;
+  int32 group_id = 3;
+}
+
+message UpdateStudentResponse{
+}
+
+message DeleteStudentRequest {
+  int32 id = 1;
+}
+
+message DeleteStudentResponse{
+}
+
+message Student {
+  int32 id = 1;
+  string name = 2;
+  Group group = 3;
+}

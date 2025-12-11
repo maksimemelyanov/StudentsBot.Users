@@ -1,0 +1,17 @@
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.Application/bin/Debug/net9.0/StudentsBot.Users.Application.deps.json
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.Application/bin/Debug/net9.0/StudentsBot.Users.Application.dll
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.Application/bin/Debug/net9.0/StudentsBot.Users.Application.pdb
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.Application/bin/Debug/net9.0/StudentsBot.Users.Domain.dll
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.Application/bin/Debug/net9.0/StudentsBot.Users.Domain.pdb
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.Application/obj/Debug/net9.0/StudentsBot.Users.Application.csproj.AssemblyReference.cache
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.Application/obj/Debug/net9.0/StudentsBot.Users.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.Application/obj/Debug/net9.0/StudentsBot.Users.Application.AssemblyInfoInputs.cache
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.Application/obj/Debug/net9.0/StudentsBot.Users.Application.AssemblyInfo.cs
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.Application/obj/Debug/net9.0/StudentsBot.Users.Application.csproj.CoreCompileInputs.cache
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.Application/obj/Debug/net9.0/Students.5338E660.Up2Date
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.Application/obj/Debug/net9.0/StudentsBot.Users.Application.dll
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.Application/obj/Debug/net9.0/refint/StudentsBot.Users.Application.dll
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.Application/obj/Debug/net9.0/StudentsBot.Users.Application.pdb
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.Application/obj/Debug/net9.0/ref/StudentsBot.Users.Application.dll
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.Application/bin/Debug/net9.0/StudentsBot.Users.External.dll
+/Users/maksimemelanov/RiderProjects/StudentsBot.Users/StudentsBot.Users.Application/bin/Debug/net9.0/StudentsBot.Users.External.pdb
